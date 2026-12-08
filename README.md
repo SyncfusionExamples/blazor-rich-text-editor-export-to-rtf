@@ -13,7 +13,7 @@ Example showing how to export Rich Text Editor content to an RTF file by calling
 
 ## Prerequisites
 
-- .NET 8.0 SDK
+- .NET 10.0 SDK
 - Visual Studio 2022+ or VS Code
 - Syncfusion DocIO license (if required)
 
